@@ -63,6 +63,7 @@ function Projects() {
 
               <div className="flex flex-wrap items-start gap-2 ">
                 <p className="px-2 border 2xl:text-xl">Javascript</p>
+                <p className="px-2 border 2xl:text-xl">PHP</p>
                 <p className="px-2 border 2xl:text-xl">Java</p>
                 <p className="px-2 border 2xl:text-xl">Python</p>
               </div>
@@ -85,6 +86,7 @@ function Projects() {
               <div className="flex flex-wrap items-start gap-2">
                 <p className="px-2 border 2xl:text-xl">Node.js</p>
                 <p className="px-2 border 2xl:text-xl">Express</p>
+                <p className="px-2 border 2xl:text-xl">Laravel</p>
                 <p className="px-2 border 2xl:text-xl">PostgreSQL</p>
                 <p className="px-2 border 2xl:text-xl">MySQL</p>
               </div>
@@ -177,7 +179,7 @@ function Projects() {
               </div>
 
               <div className="flex flex-row flex-wrap items-start gap-2 font-mono text-xs lg:gap-4 lg:text-sm">
-                <p className="px-2 border 2xl:text-xl">Tekken 8</p>
+                <p className="px-2 border 2xl:text-xl">Baldur's Gate 3</p>
                 <p className="px-2 border 2xl:text-xl">No Man's Sky</p>
                 <p className="px-2 border 2xl:text-xl">Dota 2</p>
               </div>
