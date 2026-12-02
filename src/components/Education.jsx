@@ -1,4 +1,6 @@
 import imgUrl from "../assets/jian-grad-pic.jpeg";
+import certUrl1 from "../assets/Certificates/IBM-Web-Development-Fundametals.webp";
+import certUrl2 from "../assets/Certificates/DICT-PHP-Web-Application-Framework-Laravel.webp";
 
 function Projects() {
   return (
@@ -46,6 +48,55 @@ function Projects() {
               Bulacan, Philippines
             </p>
             <hr className="w-full opacity-30" />
+          </div>
+        </div>
+
+        <div className="w-full px-8 py-4 xl:gap-8 md:px-24 md:py-8 lg:px-36 lg:py-12 xl:px-72 xl:py-16 2xl:px-80 2xl:py-20 gap-4">
+          <div className="flex flex-row items-center justify-center w-full gap-4 pb-2 dark:text-[#F9EEE8]">
+            <hr className="w-full opacity-30" />
+            <p className="opacity-30">✦</p>
+            <hr className="w-full opacity-30" />
+          </div>
+
+          <div className="flex flex-col items-center justify-center gap-4 lg:gap-8 xl:gap-12">
+            <div className="flex flex-col md:items-start justify-center items-center w-full">
+              <h2 className="text-lg font-bold md:text-xl lg:text-2xl xl:text-3xl 2xl:text-4xl md:flex font-antonio text-[#31302D] dark:text-[#C6BF8B]">
+                Certifications & Trainings
+              </h2>
+            </div>
+
+            <div className=" w-full flex flex-col items-center justify-center">
+              <div className="flex flex-col items-center justify-center gap-2">
+                <p className="text-xs lg:text-base font-mono font-light text-center md:text-left xl:text-lg 2xl:text-xl text-[#31302D] dark:text-[#F9EEE8]">
+                  PHP Web Application Framework: Laravel – DICT, 28 September
+                  2026
+                </p>
+                <img
+                  src={certUrl2}
+                  alt="certUrl1"
+                  className="w-100 shadow-[#31302D] dark:shadow-black  shadow-lg"
+                />
+              </div>
+            </div>
+
+            <div className="flex flex-row items-center justify-center w-full gap-4 pb-2 dark:text-[#F9EEE8]">
+              <hr className="w-full opacity-30" />
+              <p className="opacity-30">✦</p>
+              <hr className="w-full opacity-30" />
+            </div>
+
+            <div className=" w-full flex flex-col items-center justify-center">
+              <div className="flex flex-col items-center justify-center gap-2">
+                <p className="text-xs lg:text-base font-mono font-light text-center md:text-left xl:text-lg 2xl:text-xl text-[#31302D] dark:text-[#F9EEE8]">
+                  Web Development Fundamentals – IBM SkillsBuild, 27 August 2025
+                </p>
+                <img
+                  src={certUrl1}
+                  alt="certUrl1"
+                  className="w-100 shadow-[#31302D] dark:shadow-black  shadow-lg"
+                />
+              </div>
+            </div>
           </div>
         </div>
       </div>
