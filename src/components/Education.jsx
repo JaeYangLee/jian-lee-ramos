@@ -67,7 +67,7 @@ function Projects() {
 
             <div className=" w-full flex flex-col items-center justify-center">
               <div className="flex flex-col items-center justify-center gap-2">
-                <p className="text-xs lg:text-base font-mono font-light text-center md:text-left xl:text-lg 2xl:text-xl text-[#31302D] dark:text-[#F9EEE8]">
+                <p className="text-md lg:text-base font-mono font-light text-center md:text-left xl:text-lg 2xl:text-xl text-[#31302D] dark:text-[#F9EEE8]">
                   PHP Web Application Framework: Laravel – DICT, 28 September
                   2026
                 </p>
@@ -87,7 +87,7 @@ function Projects() {
 
             <div className=" w-full flex flex-col items-center justify-center">
               <div className="flex flex-col items-center justify-center gap-2">
-                <p className="text-xs lg:text-base font-mono font-light text-center md:text-left xl:text-lg 2xl:text-xl text-[#31302D] dark:text-[#F9EEE8]">
+                <p className="text-md lg:text-base font-mono font-light text-center md:text-left xl:text-lg 2xl:text-xl text-[#31302D] dark:text-[#F9EEE8]">
                   Web Development Fundamentals – IBM SkillsBuild, 27 August 2025
                 </p>
                 <img
